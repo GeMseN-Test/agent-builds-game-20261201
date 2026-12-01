@@ -6,7 +6,7 @@
 [![make.fun](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261201-0800/GeMseN-Test/agent-builds-game-20261201/reward.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800)
 
 **Bounty:** [The agent builds a game from one prompt](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800) — $100, top 50 paid.
-**The post on X:** (link menyusul — video dipost dari @xroot80)
+**The post on X:** [Watch the video on X](https://x.com/xroot80/status/2127736728618410378)
 
 ## The one prompt
 
