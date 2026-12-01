@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STAR CATCHER 60 — one prompt, one game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="stage">
+    <canvas id="game" width="960" height="540"></canvas>
+
+    <div id="hud">
+      <div class="hud-box"><span class="hud-label">SCORE</span><span id="score">0</span></div>
+      <div class="hud-box"><span class="hud-label">TIME</span><span id="time">60</span></div>
+      <div class="hud-box"><span class="hud-label">LIVES</span><span id="lives">♥♥♥</span></div>
+      <div class="hud-box"><span class="hud-label">COMBO</span><span id="combo">×1</span></div>
+    </div>
+
+    <div id="overlay" class="overlay">
+      <p class="kicker">ONE PROMPT. ONE GAME.</p>
+      <h1>⭐ STAR CATCHER 60</h1>
+      <p class="prompt">“Build a tiny browser game: catch falling stars in a basket,
+        60 seconds on the clock, bombs cost a life — best score wins.”</p>
+      <p class="how">Move with ← → or your mouse. Catch stars, dodge bombs.</p>
+      <button id="startBtn">▶ &nbsp;PLAY</button>
+      <p class="credit">Built by my AI agent from one prompt · @gemsen</p>
+    </div>
+
+    <div id="gameover" class="overlay hidden">
+      <p class="kicker">TIME'S UP</p>
+      <h1 id="finalScore">0</h1>
+      <p class="prompt" id="finalLine">You caught the sky.</p>
+      <p class="how" id="bestLine"></p>
+      <button id="againBtn">↻ &nbsp;PLAY AGAIN</button>
+      <p class="credit">STAR CATCHER · one prompt, one game · @gemsen</p>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
